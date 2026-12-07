@@ -182,7 +182,7 @@ const Contact = () => {
                       name="name"
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="J"
+                      placeholder=""
                       required
                       className="bg-card"
                     />
