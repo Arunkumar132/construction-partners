@@ -182,7 +182,7 @@ const Contact = () => {
                       name="name"
                       value={formData.name}
                       onChange={handleChange}
-                      placeholder="John Doe"
+                      placeholder="J"
                       required
                       className="bg-card"
                     />
@@ -197,7 +197,7 @@ const Contact = () => {
                       type="email"
                       value={formData.email}
                       onChange={handleChange}
-                      placeholder="john@example.com"
+                      placeholder=""
                       required
                       className="bg-card"
                     />
@@ -215,7 +215,7 @@ const Contact = () => {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+1 (234) 567-890"
+                      placeholder=""
                       className="bg-card"
                     />
                   </div>
@@ -228,7 +228,7 @@ const Contact = () => {
                       name="subject"
                       value={formData.subject}
                       onChange={handleChange}
-                      placeholder="Project Inquiry"
+                      placeholder=""
                       required
                       className="bg-card"
                     />
